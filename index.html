@@ -209,7 +209,7 @@ input[type=number]::-webkit-outer-spin-button, input[type=number]::-webkit-inner
       </ul>
       <ul class="notes" id="notes-eo" hidden>
         <li>依據 ISO 11137-2:2013，EO 方式為單一製令，不分三批。</li>
-        <li>總數 = 投入樣品 + 生菌 6 + 組裝QC。</li>
+        <li>總數 = 投入樣品 + 生菌 10 + 組裝QC。</li>
         <li>建議開單 = 總數 ÷ 初期良率，無條件進位（預設 90%，可調整）。</li>
         <li>EPCD 期間分配列不計入加總；IPCD 期間分配列計入。</li>
         <li>包裝測試一律 12 件，只在有包裝項目的格子出現。EO 產品 A、B 各 1 種，EO 殘留每個全週期 = 6 + 6 = 12 件。</li>
@@ -234,7 +234,7 @@ input[type=number]::-webkit-outer-spin-button, input[type=number]::-webkit-inner
 const NAMES = ['第一批', '第二批', '第三批'];
 const PK = 12;          // 包裝 per 包裝+功能 group (CBC) / per packaging cell (EO)
 const GEN_CBC = 6;      // 滅前生菌 per batch (CBC)
-const GEN_EO = 6;       // 生菌 once per EO 製令
+const GEN_EO = 10;      // 生菌 once per EO 製令
 const CBC = {
   BIO: [10, 10, 10], REC: [3, 0, 0], VER: [0, 10, 0], BF: [7, 0, 0],
   HI: [1, 0, 0], HI_EXCL: [true, false, false], MID: [1, 1, 1], CTL: [1, 0, 0]
